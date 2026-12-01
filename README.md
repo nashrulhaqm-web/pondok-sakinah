@@ -26,17 +26,18 @@ Antarmuka menggunakan Bahasa Indonesia. Proyek dibuat dengan HTML, CSS, dan Java
 - **Tailwind CSS** — styling antarmuka melalui CDN.
 - **Google Fonts** — font Plus Jakarta Sans.
 
+  ## Demo
+https://vercel.com/nashrulhaqm/pondok-sakinah
+
 ## Struktur proyek
 
-├── index.html |
-├── script.js |
-├── styles.css |
-└── img/ |
-    ├── foto-kamar-dan-hunian-1.jpeg |
-    ├── foto-kamar-dan-hunian-2.jpeg |
-    └── ... |
-
-## Demo
-https://vercel.com/nashrulhaqm/pondok-sakinah
+```text
+├── index.html
+├── script.js
+├── styles.css
+└── img/
+    ├── foto-kamar-dan-hunian-1.jpeg
+    ├── foto-kamar-dan-hunian-2.jpeg
+    └── ... 
 
 
