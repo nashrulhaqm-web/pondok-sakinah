@@ -28,17 +28,15 @@ Antarmuka menggunakan Bahasa Indonesia. Proyek dibuat dengan HTML, CSS, dan Java
 
 ## Struktur proyek
 
-```text
-.
 ├── index.html
 ├── script.js
 ├── styles.css
 └── img/
     ├── foto-kamar-dan-hunian-1.jpeg
     ├── foto-kamar-dan-hunian-2.jpeg
-    └── ...'''
+    └── ...
 
-# DEMO
+# Demo
 https://vercel.com/nashrulhaqm/pondok-sakinah
 
 
