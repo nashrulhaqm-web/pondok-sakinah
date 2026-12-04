@@ -26,8 +26,6 @@ Antarmuka menggunakan Bahasa Indonesia. Proyek dibuat dengan HTML, CSS, dan Java
 - **Tailwind CSS** — styling antarmuka melalui CDN.
 - **Google Fonts** — font Plus Jakarta Sans.
 
-  ## Demo
-https://vercel.com/nashrulhaqm/pondok-sakinah
 
 ## Struktur proyek
 
